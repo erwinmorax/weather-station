@@ -9,9 +9,8 @@ El proyecto para la recepción de datos enviados desde el dispositovo **ESP32** 
 | Tecnología | Versión |
 | --- | --- |
 | `Node.js` | `20.20.2` |
-| `Angular` | `20.19.3` |
+| `Next.js` | `16.4.3` |
 | `C/C++` | `20.19.3` |
-
 
 
 ### Estructura del Proyecto
@@ -20,70 +19,38 @@ El proyecto para la recepción de datos enviados desde el dispositovo **ESP32** 
 │   ├── src
 │   │   ├── config
 │   │   ├── controller
+│   │   ├── dto
+│   │   │   ├── auth
+│   │   │   ├── log
+│   │   │   └── telemetry
+│   │   ├── middleware
 │   │   ├── models
-│   │   └── routes
-│   ├── .gitignore
+│   │   ├── routes
+│   │   ├── service
+│   │   ├── utils
+│   │   └── app.js
+│   ├── test
+│   ├── .prettierignore
+│   ├── .prettierrc
 │   ├── README.md
+│   ├── eslint.config.mjs
 │   ├── index.js
-│   ├── package-lock.json
-│   └── package.json
-├── firmware
-│   ├── main
-│   │   ├── cert
-│   │   ├── CMakeLists.txt
-│   │   └── main.c
-│   ├── .gitignore
-│   ├── CMakeLists.txt
-│   └── README.md
-├── frontend
-│   ├── public
-│   │   ├── icons
-│   │   ├── favicon.ico
-│   │   └── manifest.webmanifest
-│   ├── src
-│   │   ├── app
-│   │   │   ├── core
-│   │   │   │   ├── auth
-│   │   │   │   └── graph
-│   │   │   ├── pages
-│   │   │   │   ├── auth
-│   │   │   │   │   ├── login
-│   │   │   │   │   ├── register
-│   │   │   │   │   └── auth.routes.ts
-│   │   │   │   └── graphs
-│   │   │   │       ├── home
-│   │   │   │       ├── humedity
-│   │   │   │       ├── telemetry
-│   │   │   │       ├── temperature
-│   │   │   │       ├── weather
-│   │   │   │       └── graphs.routes.ts
-│   │   │   ├── shared
-│   │   │   │   ├── components
-│   │   │   │   │   ├── footer
-│   │   │   │   │   └── sidebar
-│   │   │   │   └── shared.module.ts
-│   │   │   ├── app.component.css
-│   │   │   ├── app.component.html
-│   │   │   ├── app.component.spec.ts
-│   │   │   ├── app.component.ts
-│   │   │   ├── app.config.ts
-│   │   │   └── app.routes.ts
-│   │   ├── environments
-│   │   │   ├── environment.prod.ts
-│   │   │   └── environment.ts
-│   │   ├── index.html
-│   │   ├── main.ts
-│   │   └── styles.css
-│   ├── .editorconfig
-│   ├── .gitignore
-│   ├── README.md
-│   ├── angular.json
-│   ├── ngsw-config.json
-│   ├── package-lock.json
 │   ├── package.json
-│   ├── tsconfig.app.json
-│   ├── tsconfig.json
-│   └── tsconfig.spec.json
+│   ├── pnpm-lock.yaml
+│   └── pnpm-workspace.yaml
+├── frontend
+│   ├── app
+│   ├── public
+│   ├── .gitignore
+│   ├── AGENTS.md
+│   ├── README.md
+│   ├── eslint.config.mjs
+│   ├── next-env.d.ts
+│   ├── next.config.ts
+│   ├── package.json
+│   ├── pnpm-lock.yaml
+│   ├── pnpm-workspace.yaml
+│   └── tsconfig.json
 ├── .gitignore
 └── README.md
 ```
