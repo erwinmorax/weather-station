@@ -5,7 +5,7 @@ import validateTelemetry from '../middleware/validateTelemetry.js'
 
 const routerTelemetry = express.Router()
 
-routerTelemetry.get('/gettelemetry', telemetryController.getTelemetry)
-routerTelemetry.post('/savetelemetry', validateTelemetry, telemetryController.saveTelemetry)
+routerTelemetry.get('/', telemetryController.getTelemetry)
+routerTelemetry.post('/', validateTelemetry, telemetryController.saveTelemetry)
 
 export default routerTelemetry

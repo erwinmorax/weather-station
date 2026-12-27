@@ -13,7 +13,3 @@ node_modules/
 dist/
 build/
 .vscode/
-
-# Others
-request_auth.http
-request_telemetry.http
